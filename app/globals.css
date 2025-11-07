@@ -1,0 +1,286 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-gray-800;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-2 rounded-md hover:bg-secondary transition-colors;
+  }
+  
+  .section-padding {
+    @apply py-16 px-4 sm:px-6 lg:px-8;
+  }
+  
+  .three-col span {
+    max-width: 200px;
+    display: inline-block;
+    padding: 0 20px;
+    font-size: 16px;
+    vertical-align: top;
+  }
+
+  /* Animation Classes - Professional Divi Theme Style */
+  .et_animated {
+    opacity: 0;
+    animation-duration: 1s;
+    animation-fill-mode: both !important;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform, opacity;
+  }
+
+  .et_animated.animated {
+    animation-play-state: running;
+  }
+
+  /* Fade Animations */
+  @keyframes et_pb_fade {
+    0% {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .et_animated.fade {
+    animation-name: et_pb_fade;
+    animation-duration: 0.8s;
+    animation-timing-function: ease-in-out;
+  }
+
+  .et_animated.fade.animated {
+    opacity: 1;
+  }
+
+  /* Slide Bottom Animation (for banner) - Professional */
+  @keyframes et_pb_slideBottom {
+    0% {
+      transform: translate3d(0, 80px, 0);
+      opacity: 0;
+    }
+    100% {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+    }
+  }
+
+  .et_animated.slideBottom {
+    transform: translate3d(0, 80px, 0);
+    animation-name: et_pb_slideBottom;
+    animation-duration: 1s;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .et_animated.slideBottom.animated {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+
+  /* Slide Animation - Smooth */
+  @keyframes et_pb_slide {
+    0% {
+      transform: translate3d(0, 60px, 0);
+      opacity: 0;
+    }
+    100% {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+    }
+  }
+
+  .et_animated.slide {
+    transform: translate3d(0, 60px, 0);
+    animation-name: et_pb_slide;
+    animation-duration: 0.9s;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+  }
+
+  .et_animated.slide.animated {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+
+  /* Slide Left Animation */
+  @keyframes et_pb_slideLeft {
+    0% {
+      transform: translate3d(80px, 0, 0);
+      opacity: 0;
+    }
+    100% {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+    }
+  }
+
+  .et_animated.slideLeft {
+    transform: translate3d(80px, 0, 0);
+    animation-name: et_pb_slideLeft;
+    animation-duration: 0.9s;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .et_animated.slideLeft.animated {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+
+  /* Slide Right Animation */
+  @keyframes et_pb_slideRight {
+    0% {
+      transform: translate3d(-80px, 0, 0);
+      opacity: 0;
+    }
+    100% {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+    }
+  }
+
+  .et_animated.slideRight {
+    transform: translate3d(-80px, 0, 0);
+    animation-name: et_pb_slideRight;
+    animation-duration: 0.9s;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .et_animated.slideRight.animated {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+
+  /* Fade Top Animation */
+  @keyframes et_pb_fadeTop {
+    0% {
+      transform: translate3d(0, -50px, 0);
+      opacity: 0;
+    }
+    100% {
+      transform: translate3d(0, 0, 0);
+      opacity: 1;
+    }
+  }
+
+  .et_animated.fadeTop {
+    transform: translate3d(0, -50px, 0);
+    animation-name: et_pb_fadeTop;
+    animation-duration: 0.9s;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .et_animated.fadeTop.animated {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+
+  /* Fade Right Animation */
+  @keyframes et_pb_fadeRight {
+    0% {
+      transform: translate3d(80px, 0, 0) scale(0.95);
+      opacity: 0;
+    }
+    100% {
+      transform: translate3d(0, 0, 0) scale(1);
+      opacity: 1;
+    }
+  }
+
+  .et_animated.fadeRight {
+    transform: translate3d(80px, 0, 0) scale(0.95);
+    animation-name: et_pb_fadeRight;
+    animation-duration: 1s;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .et_animated.fadeRight.animated {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+
+  /* Zoom Animation */
+  @keyframes et_pb_zoom {
+    0% {
+      transform: scale(0.8);
+      opacity: 0;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  .et_animated.zoom {
+    transform: scale(0.8);
+    animation-name: et_pb_zoom;
+    animation-duration: 0.8s;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .et_animated.zoom.animated {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  /* Rotate Animation */
+  @keyframes et_pb_rotate {
+    0% {
+      transform: rotate(-5deg) scale(0.9);
+      opacity: 0;
+    }
+    100% {
+      transform: rotate(0deg) scale(1);
+      opacity: 1;
+    }
+  }
+
+  .et_animated.rotate {
+    transform: rotate(-5deg) scale(0.9);
+    animation-name: et_pb_rotate;
+    animation-duration: 0.9s;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .et_animated.rotate.animated {
+    transform: rotate(0deg) scale(1);
+    opacity: 1;
+  }
+
+  /* Scale Animation */
+  @keyframes et_pb_scale {
+    0% {
+      transform: scale(0.85);
+      opacity: 0;
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+  .et_animated.scale {
+    transform: scale(0.85);
+    animation-name: et_pb_scale;
+    animation-duration: 0.7s;
+    animation-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .et_animated.scale.animated {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .et_animated {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
+  }
+}
+
